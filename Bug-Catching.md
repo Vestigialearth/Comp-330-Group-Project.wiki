@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/42309701/invalidcharacterexception-not-catching-characters
